@@ -1,0 +1,14 @@
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\bin\Debug\net8.0\lab4dod.exe
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\bin\Debug\net8.0\lab4dod.deps.json
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\bin\Debug\net8.0\lab4dod.runtimeconfig.json
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\bin\Debug\net8.0\lab4dod.dll
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\bin\Debug\net8.0\lab4dod.pdb
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\obj\Debug\net8.0\lab4dod.GeneratedMSBuildEditorConfig.editorconfig
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\obj\Debug\net8.0\lab4dod.AssemblyInfoInputs.cache
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\obj\Debug\net8.0\lab4dod.AssemblyInfo.cs
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\obj\Debug\net8.0\lab4dod.csproj.CoreCompileInputs.cache
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\obj\Debug\net8.0\lab4dod.dll
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\obj\Debug\net8.0\refint\lab4dod.dll
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\obj\Debug\net8.0\lab4dod.pdb
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\obj\Debug\net8.0\lab4dod.genruntimeconfig.cache
+C:\унік 3\Крос-платформне програмування\lab4dod\lab4dod\obj\Debug\net8.0\ref\lab4dod.dll
